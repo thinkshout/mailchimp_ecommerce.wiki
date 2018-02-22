@@ -22,4 +22,4 @@ Reinstall command:
 
 D7 Reinstall command:
 
-    drush dis mailchimp_ecommerce_ubercart -y; drush dis mailchimp_ecommerce_ubercart -y; drush pm-uninstall mailchimp_ecommerce_ubercart -y;drush pm-uninstall mailchimp_ecommerce -y; drush en -y mailchimp_ecommerce_ubercart
+    drush dis mailchimp_ecommerce_ubercart -y; drush dis mailchimp_ecommerce -y; drush pm-uninstall mailchimp_ecommerce_ubercart -y;drush pm-uninstall mailchimp_ecommerce -y; drush en -y mailchimp_ecommerce_ubercart
