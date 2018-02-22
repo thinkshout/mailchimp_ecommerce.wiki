@@ -14,3 +14,7 @@ Did you break all your stores during development?
       mailchimp_ecommerce_log_error_message('Unable to get store: ' . $e->getMessage());
       mailchimp_ecommerce_show_error($e->getMessage());
     }
+
+Reinstall command:
+
+    drush pm-uninstall mailchimp_ecommerce_ubercart -y;drush pm-uninstall mailchimp_ecommerce -y; drush en -y mailchimp_ecommerce_ubercart
